@@ -1,6 +1,4 @@
 print("hello world")
 print("A")
-print("DOG")
-print("CAT")
 print("B")
 print("C")
