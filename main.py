@@ -1,4 +1,5 @@
 print("hello world")
 print("A")
+print("DOG")
 print("B")
 print("C")
